@@ -1,0 +1,11 @@
+{
+  "hosts": [
+    {"id":"LAB-WS-01", "profile":"workstation", "evidence":{
+      "system_volume_encrypted":true, "firewall_all_profiles_enabled":true
+    }},
+    {"id":"LAB-FS-01", "profile":"file-server", "evidence":{
+      "firewall_all_profiles_enabled":true, "security_log_retention_days":7,
+      "guest_account_enabled":false
+    }}
+  ]
+}

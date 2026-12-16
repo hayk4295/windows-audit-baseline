@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "workstation": [
+      {"id":"disk-protection", "field":"system_volume_encrypted", "op":"eq", "expected":true},
+      {"id":"workstation-firewall", "field":"firewall_all_profiles_enabled", "op":"eq", "expected":true},
+      {"id":"idle-lock", "field":"idle_lock_minutes", "op":"eq", "expected":10}
+    ],
+    "file-server": [
+      {"id":"server-firewall", "field":"firewall_all_profiles_enabled", "op":"eq", "expected":true},
+      {"id":"event-retention", "field":"security_log_retention_days", "op":"gte", "expected":14},
+      {"id":"guest-disabled", "field":"guest_account_enabled", "op":"eq", "expected":false}
+    ]
+  }
+}
